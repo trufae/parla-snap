@@ -42,7 +42,7 @@ slots:
 parts:
   parla:
     source: https://github.com/trufae/parla.git
-    source-tag: "0.11.0"
+    source-tag: "0.12.0"
     source-type: git
     plugin: meson
     meson-parameters:
