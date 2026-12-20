@@ -63,11 +63,11 @@ parts:
     build-packages:
       - cargo
     build-environment:
-      - DELTACHAT_VERSION: "2.72.0"
+      - DELTACHAT_VERSION: "v2.72.0"
     override-build: |
       cargo install \
         --profile release \
         --root "${CRAFT_PART_INSTALL}/usr" \
         --git https://github.com/chatmail/core.git \
-        --tag "v${DELTACHAT_VERSION}" \
+        --tag "${DELTACHAT_VERSION}" \
         deltachat-rpc-server
