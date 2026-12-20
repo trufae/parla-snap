@@ -43,11 +43,6 @@ slots:
     bus: session
     name: io.github.trufae.Parla
 parts:
-  glottie:
-    source: https://github.com/trufae/glottie.git
-    source-tag: "v0.1.0"
-    source-type: git
-    plugin: meson
   parla:
     source: https://github.com/trufae/parla.git
     source-tag: "0.13.0"
@@ -56,10 +51,24 @@ parts:
     meson-parameters:
       - --prefix=/usr
       - -Dupdate_checks=false
+    override-pull: |
+      craftctl default
+      meson subprojects download
     parse-info: [usr/share/metainfo/io.github.trufae.Parla.metainfo.xml]
     build-packages:
+      - libgstreamer-plugins-bad1.0-dev
+      - libgstreamer-plugins-base1.0-dev
+      - libgstreamer1.0-dev
       - libwebkitgtk-6.0-dev
     stage-packages:
+      - gstreamer1.0-pipewire
+      - gstreamer1.0-plugins-bad
+      - gstreamer1.0-plugins-base
+      - gstreamer1.0-plugins-good
+      - libnice10
+      - libpipewire-0.3-0
+      - libspa-0.2-modules
+      - libsrtp2-1
       - libwebkitgtk-6.0-4
       - unzip
       - zip
