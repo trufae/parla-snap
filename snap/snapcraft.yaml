@@ -43,6 +43,11 @@ slots:
     bus: session
     name: io.github.trufae.Parla
 parts:
+  glottie:
+    source: https://github.com/trufae/glottie.git
+    source-tag: "v0.1.0"
+    source-type: git
+    plugin: meson
   parla:
     source: https://github.com/trufae/parla.git
     source-tag: "0.13.0"
