@@ -81,5 +81,3 @@ parts:
         --git https://github.com/chatmail/core.git \
         --tag "${DELTACHAT_VERSION}" \
         deltachat-rpc-server
-  glottie:
-    source-tag: v0.1.0
