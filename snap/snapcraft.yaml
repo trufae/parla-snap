@@ -73,7 +73,7 @@ parts:
     build-packages:
       - cargo
     build-environment:
-      - DELTACHAT_VERSION: "v2.72.0"
+      - DELTACHAT_VERSION: "v2.73.0"
     override-build: |
       cargo install \
         --profile release \
